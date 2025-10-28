@@ -33,14 +33,28 @@ console.log(solarSystem[7].moons[1]);
 solarSystem[1].moons.push("Endor");
 
 // 4. Add a Pluto object to the solarSystem array using .push. The object should contain Pluto's name, ringSystem boolean, and moons array (which includes "Charon").
-
+solarSystem.push({
+  name: "Pluto",
+  ringSystem: false,
+  moons: ["Charon"],
+});
 // 5. Add a new key-value pair to the the Earth object: the key should be 'diameter', and the value should be Earth's diameter in miles represented as a string.
+solarSystem[2].diameter = "7917.5 miles";
 
 // 6. Change Mercury's ringSystem boolean to true.
+solarSystem[0].ringSystem = true;
 
 // 7. Change Uranus' moon "Umbriel" to "Oberon"
+solarSystem[6].moons[3] = "Oberon";
 
-// 8. Iterate through the solarSystem array and print only the objects that have a ringSystem (where ringSystem: true), and ignore the others.
+// 8. Iterate through the solarSystem array and print only the objects that have a ringSystem
+// (where ringSystem: true), and ignore the others.
+for (let i = 0; i < solarSystem.length; i++) {
+  if (solarSystem[i].ringSystem) {
+    console.log(solarSystem[i]);
+  }
+}
+
 //////////////////////////////
 // The Solar System, Part 2 //
 //////////////////////////////
