@@ -30,6 +30,7 @@ console.log(solarSystem[4].moons);
 console.log(solarSystem[7].moons[1]);
 
 // 3. Add a new moon called "Endor" to Venus' moons array.
+solarSystem[1].moons.push("Endor");
 
 // 4. Add a Pluto object to the solarSystem array using .push. The object should contain Pluto's name, ringSystem boolean, and moons array (which includes "Charon").
 
